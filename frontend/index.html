@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Management System</h1>
+        <p>Student Course API Integration</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Add New Student</h2>
+
+            <form id="studentForm">
+                <input type="text" id="name"
+                    placeholder="Student Name" required>
+
+                <input type="text" id="course"
+                    placeholder="Course (e.g. BSIT)" required>
+
+                <input type="number" id="year"
+                    placeholder="Year Level" min="1" required>
+
+                <button type="submit" id="submitBtn">
+                    Add Student
+                </button>
+
+                <button type="button" id="cancelBtn" hidden>
+                    Cancel Edit
+                </button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Student Records</h2>
+
+            <input type="text" id="search"
+                placeholder="Search student...">
+
+            <p id="totalStudents">Loading students...</p>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Course</th>
+                            <th>Year</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentTable">
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="message"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
